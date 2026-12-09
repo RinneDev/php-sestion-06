@@ -1,0 +1,76 @@
+.custom-navbar {
+    background-color: #292929;
+    min-height: 72px;
+    width: 100%;
+    overflow: visible;
+}
+
+.custom-navbar .nav-link {
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #8255ff;
+}
+
+
+.custom-navbar .dropdown {
+    position: relative;
+}
+
+.custom-navbar .dropdown-menu {
+    right: 0;
+    left: auto;
+    top: 100%;
+    margin-top: 0;
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    min-width: 160px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* باز شدن با هاور */
+@media (min-width: 992px) {
+    .custom-navbar .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+}
+
+.custom-navbar .dropdown-item {
+    text-align: right;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+.custom-navbar .dropdown-item:hover {
+    background-color: #7952f6;
+    color: white;
+}
+
+/*  دانلود */
+.download-btn {
+    background-color: #7952f6;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.download-btn:hover {
+    background-color: #6841e8;
+    color: white;
+}
+
+h2.middle1 {
+    color: #d63384 !important;
+}
+
+h2.middle2 {
+    color: #198754 !important;
+}

@@ -15,7 +15,7 @@
 
 <div class="container align-items-center d-flex justify-content-center ">
 
-          <div class="w-75">
+          <div class="w-75 mt-6">
               <nav class="custom-navbar " dir="rtl">
 
                   <div class="nav-overflow g-2 " data-bs-toggle="nav-overflow">
