@@ -8,9 +8,9 @@
     <title>Document</title>
     <link rel="stylesheet" href="{{ asset('Bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{asset('Font-awesomepro7-3-1/css/all.min.css')}}">
-    <link rel="stylesheet" href="{{asset('style.css')}}">
+    <link rel="stylesheet" href="{{asset('css/style.css')}}">
 </head>
-<body class="bg-white fg-black">
+<body class="secendry">
 
 
 <div class="container align-items-center d-flex justify-content-center ">
@@ -19,8 +19,7 @@
               <nav class="custom-navbar " dir="rtl">
 
                   <div class="nav-overflow g-2 " data-bs-toggle="nav-overflow">
-                      <ul class="nav nav-pills align-items-center flex-nowrap
-                      theme-reset">
+                      <ul class="nav nav-pills align-items-center flex-nowrap   theme-reset">
 
                           <li class="nav-item">
                               <a href="#">
@@ -84,11 +83,9 @@
                               <a class="nav-link" href="#">آموزش یاران</a>
                           </li>
 
-                          <li class="nav-item nav-link active ms-auto">
-                              <a href="#" class="download-btn d-flex align-items-center
-                            gap-2 text-decoration-none fg-white">
+                          <li class="nav-item ms-auto">
+                              <a href="#" class="download-btn d-flex align-items-center gap-2 text-decoration-none fg-white">
                                   دانلود اپلیکیشن
-                                  <i class="bi bi-file-earmark-arrow-down"></i>
                               </a>
                           </li>
                       </ul>
