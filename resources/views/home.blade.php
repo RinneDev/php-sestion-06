@@ -57,35 +57,35 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class="fg-accent fw-bold display-3">۶</h2>
+                        <h2 class="fg-accent fw-bold display-3">6</h2>
                         <h3>پایه ششم</h3>
                     </div>
                 </div>
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class="fg-accent fw-bold display-3">۵</h2>
+                        <h2 class="fg-accent fw-bold display-3">5</h2>
                         <h3>پایه پنجم</h3>
                     </div>
                 </div>
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class="fg-accent fw-bold display-3">۴</h2>
+                        <h2 class="fg-accent fw-bold display-3">4</h2>
                         <h3>پایه چهارم</h3>
                     </div>
                 </div>
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class="fg-accent fw-bold display-3">۳</h2>
+                        <h2 class="fg-accent fw-bold display-3">3</h2>
                         <h3>پایه سوم</h3>
                     </div>
                 </div>
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class="fg-accent fw-bold display-3">۲</h2>
+                        <h2 class="fg-accent fw-bold display-3">2</h2>
                         <h3>پایه دوم</h3>
                     </div>
                 </div>
@@ -125,7 +125,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-4 shadow p-4 text-center h-100">
-                        <h2 class=" fw-bold display-3 middle1">۶</h2>
+                        <h2 class=" fw-bold display-3 middle1">8</h2>
                         <h3>پایه هشتم </h3>
                     </div>
                 </div>
