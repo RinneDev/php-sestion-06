@@ -12,7 +12,6 @@
 </head>
 <body class="secendry">
 
-
 <div class="container align-items-center d-flex justify-content-center ">
 
           <div class="w-75 mt-6">
@@ -99,8 +98,7 @@
 
 @yield('body-home')
 
-
-
+@yield('upload')
 
 <footer class=" py-5">
     <div class="container">
