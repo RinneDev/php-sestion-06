@@ -1,4 +1,3 @@
-
 @extends('master')
 
 @section('body-home')
@@ -14,9 +13,9 @@
 
                 <div class="col-12 lg:col-7 text-end">
 
-                    <h2 class="fw-bold">
+                    <h1 class="fw-bold">
                         !    با ما دیگر نگران سوالات و امتحانات خود نباشید
-                    </h2>
+                    </h1>
 
                     <hr style="
                 width: 55%;
@@ -45,14 +44,7 @@
 
         <div class="text-end ">
             <h2>پایه تحصیلی را انتخاب کنید </h2>
-            <hr style="
-                width: 5%;
-                border: 0;
-                border-top: 3px solid #7049f5;
-                margin-right: 0;
-                margin-left: auto;
-                opacity: 1;
-            ">
+            <hr class="hr-border">
             <div class="row g-3">
 
                 <div class="col-6 md:col-4 lg:col-2">

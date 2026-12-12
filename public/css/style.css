@@ -63,6 +63,15 @@
     background-color: #6841e8;
     color: white;
 }
+.hr-border{
+    width: 9%;
+    border: 0;
+    border-top: 2px solid #7049f5;
+    margin-top: 0 !important;
+    margin-right: 0;
+    margin-left: auto;
+    opacity: 1;
+}
 
 .middle1 {
     color: #d63384 !important;
@@ -71,3 +80,11 @@
 .middle2 {
     color: #198754 !important;
 }
+
+.upload-img{
+    display: block;
+    max-width: 500px;
+    margin: auto;
+    width: 100%;
+}
+
