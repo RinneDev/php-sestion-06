@@ -27,7 +27,7 @@
                           </li>
 
                           <li class="nav-item">
-                              <a class="nav-link" href="#">خانه</a>
+                              <a class="nav-link" href="{{route('home')}}">خانه</a>
                           </li>
 
                           <li class="nav-item position-relative">
@@ -67,7 +67,7 @@
                           </li>
 
                           <li class="nav-item">
-                              <a class="nav-link" href="#">ارسال محتوا</a>
+                              <a class="nav-link" href="{{route('upload')}}">ارسال محتوا</a>
                           </li>
 
                           <li class="nav-item">
