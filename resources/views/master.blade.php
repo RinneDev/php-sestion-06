@@ -22,7 +22,7 @@
 
                           <li class="nav-item">
                               <a href="#">
-                                  <img src="{{ asset('image/Pic1-min.png') }}" width="48" alt="logo">
+                                  <img src="{{ asset('img/Pic1-min.png') }}" width="48" alt="logo">
                               </a>
                           </li>
 
@@ -60,7 +60,7 @@
                                   متوسطه دوم
                               </button>
                               <div class="menu">
-                                  <a class="menu-item" href="#">کلاس دهم</a>
+                                  <a class="menu-item" href="{{route('tenth')}}">کلاس دهم</a>
                                   <a class="menu-item" href="#">کلاس یازدهم</a>
                                   <a class="menu-item" href="#">کلاس دوازدهم</a>
                               </div>
@@ -99,6 +99,10 @@
 @yield('body-home')
 
 @yield('upload')
+
+
+
+@yield('tenth-books')
 
 <footer class=" py-5">
     <div class="container">

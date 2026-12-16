@@ -7,7 +7,7 @@
 
         {{-- عکس  --}}
         <div class="d-flex justify-content-center align-items-center">
-            <img src="{{ asset('image/Pic34-min.png') }}"
+            <img src="{{ asset('img/Pic34-min.png') }}"
                  alt=""
                  class="upload-img">
         </div>
@@ -44,13 +44,13 @@
 
             <div class="col-12 md:col-6 xl:col">
                 <select class="form-control rounded-4 py-3" id="lesson" disabled>
-                    <option selected disabled value="">درس</option>
+                    <option value="">درس</option>
                 </select>
             </div>
 
             <div class="col-12 md:col-6 xl:col">
                 <select class="form-control rounded-4 py-3" id="chapter" disabled>
-                    <option selected disabled value="">فصل</option>
+                    <option value="">فصل</option>
                 </select>
             </div>
 
