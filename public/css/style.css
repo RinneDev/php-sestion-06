@@ -88,3 +88,11 @@
     width: 100%;
 }
 
+.select {
+    direction: rtl;
+    text-align: right;
+}
+
+.br-ho{
+    border: #d63384 solid 2px;
+}
