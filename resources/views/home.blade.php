@@ -49,7 +49,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                        <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">6</h2>
                             <h3>پایه ششم</h3>
                         </a>
@@ -58,14 +58,15 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#"> <h2 class="fg-accent fw-bold display-3">5</h2>
+                       <a href="#" class="fg text-decoration-none">
+                           <h2 class="fg-accent fw-bold display-3">5</h2>
                             <h3>پایه پنجم</h3></a>
                     </div>
                 </div>
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">4</h2>
                             <h3>پایه چهارم</h3>
                         </a>
@@ -74,7 +75,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">3</h2>
                             <h3>پایه سوم</h3>
                         </a>
@@ -83,7 +84,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">2</h2>
                             <h3>پایه دوم</h3>
                         </a>
@@ -92,7 +93,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">1</h2>
                             <h3>پایه اول</h3>
                         </a>
@@ -101,7 +102,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3">12</h2>
                             <h3>پایه دوازدهم </h3>
                         </a>
@@ -110,7 +111,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fg-accent fw-bold display-3 middle2">11</h2>
                             <h3>پایه یازدهم </h3>
                         </a>
@@ -128,7 +129,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                       <a href="#">
+                      <a href="#" class="fg text-decoration-none">
                            <h2 class=" fw-bold display-3 middle1">9</h2>
                            <h3>پایه نهم </h3>
                        </a>
@@ -137,7 +138,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class=" fw-bold display-3 middle1">8</h2>
                             <h3>پایه هشتم </h3>
                         </a>
@@ -146,7 +147,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#">
+                       <a href="#" class="fg text-decoration-none">
                             <h2 class="fw-bold display-3 middle1">7</h2>
                             <h3>پایه هفتم </h3>
                         </a>
