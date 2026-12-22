@@ -8,7 +8,9 @@
     <title>@yield('page_title').padres</title>
     <link rel="stylesheet" href="{{ asset('Bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{asset('Font-awesomepro7-3-1/css/all.min.css')}}">
+    <link rel="stylesheet" href="{{asset("https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css")}}">
     <link rel="stylesheet" href="{{asset('css/style.css')}}">
+
 </head>
 <body class="secendry">
 
@@ -21,7 +23,7 @@
                       <ul class="nav nav-pills align-items-center flex-nowrap   theme-reset">
 
                           <li class="nav-item">
-                              <a href="#">
+                              <a href="{{route('home')}}">
                                   <img src="{{ asset('img/Pic1-min.png') }}" width="48" alt="logo">
                               </a>
                           </li>
@@ -100,8 +102,6 @@
 
 @yield('upload')
 
-
-
 @yield('tenth-books')
 
 <footer class=" py-5">
@@ -155,7 +155,7 @@
                 <div class="d-flex align-items-start gap-2">
                     <i class="fa-solid fa-map-location-dot fg-warning fs-5"></i>
                     <p class=" mb-0 py-3">
-                        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                        Lorem ipsum dolor sit amet, consectetur radicalising elit.
                         Libero, quaerat?
                     </p>
                 </div>
@@ -163,7 +163,7 @@
 
         </div>
 
-        <hr class="border-b-black my-4">
+        <hr class=" my-4">
 
         <p class="text-center  mb-0 py-5">
             Copyright © 2026 All Rights Reserved.
@@ -173,5 +173,7 @@
 </footer>
 
 <script type="module"  src="{{asset('Bootstrap/js/bootstrap.bundle.min.js')}}"></script>
+<script src= "{{asset("https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js")}}" ></script>
+<script src="{{asset('js/home.js')}}"></script>
 </body>
 </html>
