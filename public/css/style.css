@@ -93,6 +93,15 @@
     text-align: right;
 }
 
-.br-ho{
-    border: #d63384 solid 2px;
+    .br-ho{
+        border: #d63384 solid 2px;
+}
+
+.img-library {
+    width: 90px;
+    height: 110px;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+    padding: 0;
 }

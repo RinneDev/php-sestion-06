@@ -1,36 +1,54 @@
-
 @extends('master')
+
 @section('page_title')
-  tenth
+    دروس پایه دهم
 @endsection
+
 @section('tenth-books')
-<section class="container my-12">
 
-    <div class="d-flex justify-content-center">
-        <h1>دروس پایه دهم </h1>
-    </div>
+    <section class="container my-5" dir="rtl">
 
-    <div class="row">
+            <div class="text-center mb-5">
 
-        @foreach($books as $book)
-            <article class="md:col-4 mb-4 md:mb-0">
-                <div class="card rounded-4 overflow-hidden">
-                    <div class="card-body d-flex align-items-center g-3">
+                <h1 class="fw-bold mb-3">
+                    دروس پایه دهم
+                </h1>
 
-                        <img src="{{asset('img/tenth/' . $book['image_url'] ) }}"
-                             alt="{{ $book['book_name']}}"
-                             height="20%"
-                             width="20%"
-                        >
+            <p class="fw-bold mb-0 text-start">
+                یکی از دروس پایه دهم را انتخاب کنید!
+            </p>
+                <hr class="hr-border"
+                style="width: 17%;">
+        </div>
 
-                        <h4 class="fg-primary mb-0">{{$book['book_name']}}</h4>
+        <div class="row g-3 container mb-12 ">
+            @foreach($books as $book)
 
-                    </div>
-                </div>
-              </article>
-        @endforeach
-     </div>
+                <article class="md:col-4 shadow-sm rounded-4">
 
-</section>
+                        <div class=" d-flex align-items-center gap-3">
+
+                           <div class="col-6"> <h5 class="fg-accent fw-bold mb-0">
+                                   {{ $book->book_name }}
+                               </h5>
+                           </div>
+                            <div class="col-6">
+                                <img
+                                    src="{{ asset('img/tenth/' . $book->image_url) }}"
+                                    alt="{{ $book->book_name }}"
+                                    class="img-library"
+                                >
+
+                            </div>
+                        </div>
+
+                </article>
+
+            @endforeach
+
+        </div>
+
+    </section>
 
 @endsection
+
