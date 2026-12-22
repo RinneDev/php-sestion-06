@@ -1,6 +1,8 @@
 
 @extends('master')
-
+@section('page_title')
+  tenth
+@endsection
 @section('tenth-books')
 <section class="container my-12">
 

@@ -1,5 +1,5 @@
 @extends('master')
-
+@section('page_title')home@endsection
 @section('body-home')
     <section class="pe-12 my-12">
         <div class="container-fluid px-lg-5 py-4 " style="margin-top: 100px ">
