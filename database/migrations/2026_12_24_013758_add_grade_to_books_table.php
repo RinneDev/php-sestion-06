@@ -12,19 +12,12 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('books', function (Blueprint $table) {
-            $table->string('image_url')
-                ->nullable()
-                ->after('name');
+            $table->string('grade')->nullable();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
-        Schema::table('books', function (Blueprint $table) {
-            //
-        });
+    //
     }
 };

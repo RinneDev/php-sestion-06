@@ -10,7 +10,7 @@ class MyController extends Controller
     public function tenth()
     {
 
-    $books = Book::all();
+        $books = Book::where('grade', '10')->get();
 
     return view('High-school-2.tenth', compact('books'));
     }
@@ -28,4 +28,12 @@ class MyController extends Controller
         //
 
     }
+
+    public function eleventh()
+    {
+        $books = Book::where('grade', '11')->get();
+
+        return view('High-school-2.eleventh', compact('books'));
+    }
+
 }
