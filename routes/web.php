@@ -11,6 +11,9 @@ Route::get('/upload', function () {
     return view('upload');
 }) ->name('upload');
 
+Route::post('/upload', [MyController::class, 'store'])
+    ->name('upload.store');
+
 route::get('/tenth', [myController::class, 'tenth'])
 ->name('tenth');
 
