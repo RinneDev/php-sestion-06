@@ -63,7 +63,7 @@
                               </button>
                               <div class="menu">
                                   <a class="menu-item" href="{{route('tenth')}}">کلاس دهم</a>
-                                  <a class="menu-item" href="#">کلاس یازدهم</a>
+                                  <a class="menu-item" href="{{route('eleventh')}}">کلاس یازدهم</a>
                                   <a class="menu-item" href="#">کلاس دوازدهم</a>
                               </div>
                           </li>

@@ -29,13 +29,13 @@
                         <div class=" d-flex align-items-center gap-3">
 
                            <div class="col-6"> <h5 class="fg-accent fw-bold mb-0">
-                                   {{ $book->book_name }}
+                                   {{ $book['book_name'] }}
                                </h5>
                            </div>
                             <div class="col-6">
                                 <img
-                                    src="{{ asset('img/tenth/' . $book->image_url) }}"
-                                    alt="{{ $book->book_name }}"
+                                    src="{{ asset('img/High-school-2/tenth/' . $book['image_url']) }}"
+                                    alt="{{ $book['book_name'] }}"
                                     class="img-library"
                                 >
 

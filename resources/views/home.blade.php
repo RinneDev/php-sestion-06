@@ -134,7 +134,7 @@
 
                 <div class="col-6 md:col-4 lg:col-2">
                     <div class="bg-white rounded-6 shadow p-4 text-center h-100">
-                        <a href="#" class="fg-black link-none">
+                        <a href="{{route('eleventh')}}" class="fg-black link-none">
                             <h2 class="fg-accent fw-bold display-3 middle2">11</h2>
                             <h3>پایه یازدهم </h3>
                         </a>

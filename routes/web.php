@@ -15,5 +15,9 @@ Route::post('/upload', [MyController::class, 'store'])
     ->name('upload.store');
 
 route::get('/tenth', [myController::class, 'tenth'])
-->name('tenth');
+    ->name('tenth');
+
+route::get('/eleventh', [myController::class, 'eleventh'])
+    ->name('eleventh');
+
 
