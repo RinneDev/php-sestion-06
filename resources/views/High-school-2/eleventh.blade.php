@@ -1,0 +1,54 @@
+@extends('master')
+
+@section('page_title')
+    دروس پایه یازدهم
+@endsection
+
+@section('tenth-books')
+
+    <section class="container my-5" dir="rtl">
+
+        <div class="text-center mb-5">
+
+            <h1 class="fw-bold mb-3">
+                دروس پایه یازدهم
+            </h1>
+
+            <p class="fw-bold mb-0 text-start">
+                یکی از دروس پایه یازدهم را انتخاب کنید!
+            </p>
+            <hr class="hr-border"
+                style="width: 17%;">
+        </div>
+
+        <div class="row g-3 container mb-12 ">
+            @foreach($books as $book)
+
+                <article class="md:col-4 shadow-sm rounded-4">
+
+                    <div class=" d-flex align-items-center gap-3">
+
+                        <div class="col-6"> <h5 class="fg-accent fw-bold mb-0">
+                                {{ $book['book_name'] }}
+                            </h5>
+                        </div>
+                        <div class="col-6">
+                            <img
+                                src="{{ asset('img/High-school-2/eleventh/' . $book['image_url']) }}"
+                                alt="{{ $book['book_name'] }}"
+                                class="img-library"
+                            >
+
+                        </div>
+                    </div>
+
+                </article>
+
+            @endforeach
+
+        </div>
+
+    </section>
+
+@endsection
+
