@@ -209,7 +209,7 @@
             <div class="col-12 md:col-6 text-center mt-12">
                 <img
                     src="{{ asset('img/img-for-home/Pic9-min37 (1).png') }}"
-                    alt="application-padres"
+                    alt="application-paadrse"
                     class="img-fluid"
                     style="max-width: 400px;"
                 >

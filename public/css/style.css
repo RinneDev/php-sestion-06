@@ -380,3 +380,9 @@
     }
 
 }
+
+
+.upload-d{
+    border-style: dashed !important;
+    min-height: 225px;
+}
