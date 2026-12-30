@@ -31,7 +31,7 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 
 The following diagram illustrates the database structure and relationships between the tables used in the Paadars project.
 
-![Paadars Database Schema](docs/database/database-schema.webp)
+![Paadars Database Schema](docs/database/Paadars.png)
 
 ### Database Tables
 
