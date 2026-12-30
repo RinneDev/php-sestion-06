@@ -386,3 +386,11 @@
     border-style: dashed !important;
     min-height: 225px;
 }
+.hr-border-ab-us{
+    width: 12%;
+    border: 0;
+    border-top: 2px solid #7049f5;
+    margin-top: 0 !important;
+    opacity: 1;
+    margin: auto;
+}
