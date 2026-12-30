@@ -4,7 +4,7 @@
     دروس پایه یازدهم
 @endsection
 
-@section('tenth-books')
+@section('books')
 
     <section class="container my-5" dir="rtl">
 
@@ -25,22 +25,25 @@
             @foreach($books as $book)
 
                 <article class="md:col-4 shadow-sm rounded-4">
+                    <a href="{{route('books.show' , ['book' => $book->id])}}" class="text-decoration-none ">
 
-                    <div class=" d-flex align-items-center gap-3">
+                        <div class=" d-flex align-items-center gap-3">
 
-                        <div class="col-6"> <h5 class="fg-accent fw-bold mb-0">
-                                {{ $book['book_name'] }}
-                            </h5>
+                            <div class="col-6"> <h5 class="fg-accent fw-bold mb-0">
+                                    {{ $book['book_name'] }}
+                                </h5>
+                            </div>
+                            <div class="col-6">
+                                <img
+                                    src="{{ asset('img/High-school-2/eleventh/' . $book['image_url']) }}"
+                                    alt="{{ $book['book_name'] }}"
+                                    class="img-library"
+                                >
+
+                            </div>
                         </div>
-                        <div class="col-6">
-                            <img
-                                src="{{ asset('img/High-school-2/eleventh/' . $book['image_url']) }}"
-                                alt="{{ $book['book_name'] }}"
-                                class="img-library"
-                            >
 
-                        </div>
-                    </div>
+                    </a>
 
                 </article>
 

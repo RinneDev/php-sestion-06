@@ -1,6 +1,6 @@
 @extends('master')
 @section('page_title') home @endsection
-@section('body-home')
+@section('body')
     <section class=" my-12 container" dir="rtl">
         <div class="-fluid px-lg-5 py-4 " style="margin-top: 100px ">
             <div class="row align-items-start">

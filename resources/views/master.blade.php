@@ -98,18 +98,16 @@
 
 </div>
 
-@yield('body-home')
+@yield('body')
 
-@yield('upload')
-
-@yield('tenth-books')
+@yield('books')
 
 <footer class=" py-5">
     <div class="container">
         <div class="row g-4">
 
             <div class="col-12 md:col-6 lg:col-4">
-                <h4 class="fg-warning mb-3">Lorem</h4>
+                <h4 class="fg-accent mb-3">Lorem</h4>
                 <p>
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                     Doloribus ex, facere inventore ipsa libero praesentium.
@@ -117,7 +115,7 @@
             </div>
 
             <div class="col-12 md:col-6 lg:col-4">
-                <h5 class="fg-warning mb-3">Quick Links</h5>
+                <h5 class="fg-accent mb-3">Quick Links</h5>
                 <ul class="list-unstyled">
                     <li class="mb-2"><a href="#" class="fg-black text-decoration-none">Home</a></li>
                     <li class="mb-2"><a href="#" class="fg-black text-decoration-none">About</a></li>
@@ -128,7 +126,7 @@
             </div>
 
             <div class="col-12 md:col-6 lg:col-4">
-                <h5 class="fg-warning mb-3">Follow Us</h5>
+                <h5 class="fg-accent mb-3">Follow Us</h5>
 
                 <div class="d-flex fg-black">
                     <a href="#" class="fg-black">
@@ -150,10 +148,10 @@
             </div>
 
             <div class="col-12 md:col-6 lg:col-4">
-                <h5 class="fg-warning mb-3">Contact Us</h5>
+                <h5 class="fg-accent mb-3">Contact Us</h5>
 
                 <div class="d-flex align-items-start gap-2">
-                    <i class="fa-solid fa-map-location-dot fg-warning fs-5"></i>
+                    <i class="fa-solid fa-map-location-dot fg-accent fs-5"></i>
                     <p class=" mb-0 py-3">
                         Lorem ipsum dolor sit amet, consectetur radicalising elit.
                         Libero, quaerat?

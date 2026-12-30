@@ -4,7 +4,7 @@
     uplode
 @endsection
 
-@section('upload')
+@section('body')
 
     <section class="row justify-content-center">
 
