@@ -36,4 +36,12 @@ class MyController extends Controller
         return view('High-school-2.eleventh', compact('books'));
     }
 
+    public function show(Book $book)
+    {
+
+        return view('books.show', compact('book'));
+
+
+    }
+
 }

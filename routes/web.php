@@ -11,13 +11,20 @@ Route::get('/upload', function () {
     return view('upload');
 }) ->name('upload');
 
+Route::get('about-us', function () {
+    return view('about-us');
+});
+
 Route::post('/upload', [MyController::class, 'store'])
     ->name('upload.store');
 
-route::get('/tenth', [myController::class, 'tenth'])
+route::get('/tenth', [MyController::class, 'tenth'])
     ->name('tenth');
 
-route::get('/eleventh', [myController::class, 'eleventh'])
+route::get('/eleventh', [MyController::class, 'eleventh'])
     ->name('eleventh');
+
+Route::get('/books/{book}', [MyController::class, 'show'])
+    ->name('books.show');
 
 
